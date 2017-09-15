@@ -51,11 +51,17 @@ As for the *input data*, it is a modification of the target data using Python’
 </center>
 
 #### Results (MTGRU vs GRU)
+Example 1
 <p align="center">
   <img src="https://github.com/gcunhase/SentenceCorrection/blob/master/images/dataset3_ex1.png" width="400" alt="Example 1" hspace="20">
+</p>
+
+Example 2
+<p>
   <img src="https://github.com/gcunhase/SentenceCorrection/blob/master/images/dataset3_ex2.png" width="400" alt="Example 2">
 </p>
 
+Table of results
 <p align="center">
 <img src="https://github.com/gcunhase/SentenceCorrection/blob/master/images/mtgru%20vs%20gru%20-%20bleu%20table%20-%20iconip17.png" width="400" alt="BLEU Table">
 </p>
