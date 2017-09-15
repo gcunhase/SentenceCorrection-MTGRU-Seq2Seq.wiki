@@ -63,5 +63,5 @@ Example 2
 
 Table of results
 <p align="left">
-<img src="https://github.com/gcunhase/SentenceCorrection/blob/master/images/mtgru%20vs%20gru%20-%20bleu%20table%20-%20iconip17.png" width="400" alt="BLEU Table">
+<img src="https://github.com/gcunhase/SentenceCorrection/blob/master/images/mtgru%20vs%20gru%20-%20bleu%20table%20-%20iconip17.png" width="300" alt="BLEU Table">
 </p>
