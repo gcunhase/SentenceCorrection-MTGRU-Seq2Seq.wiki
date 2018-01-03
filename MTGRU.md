@@ -10,7 +10,12 @@ Check related [paper](https://arxiv.org/abs/1607.00718): Minsoo Kim, Moirangthem
 * *scores.sh*: automatically calculates the BLEU and ROUGE scores of 2 test datasets originated by the MTGRU model
 
 ### For Tensorflow 1.2.1
-* in *run_summarization.py* add:
+* Running code:
+  ```
+  python translate_correctedBuckets.py
+  ```
+
+* In *run_summarization.py* add:
   ```python
   import sys
   sys.path.append("/home/jg/Desktop/rnn/translate-mtgru/")
@@ -20,7 +25,7 @@ Check related [paper](https://arxiv.org/abs/1607.00718): Minsoo Kim, Moirangthem
   * *core_rnn_cell_impl.py*: ```/usr/local/cuda-8.0/tensorflow/tensorflow/contrib/rnn/python/ops/```
   * *rnn_cell_impl.py* is the new *core_rnn_cell_impl.py*?: ```/tensorflow/python/ops/```
   * Add in *rnn_cell_impl.py*: MTGRUCell, MultiMTRNNCell and ```from tensorflow.python.ops.math_ops import tanh```
-  
+
 ### Error
 Works only on Tensorflow 1.0.1: IBM server
 
