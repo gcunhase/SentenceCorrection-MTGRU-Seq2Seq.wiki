@@ -1,1 +1,1 @@
-Welcome to the SentenceCorrection wiki!
+WCCI/IJCNN 2018 in Rio de Janeiro (SUBMITTED)
