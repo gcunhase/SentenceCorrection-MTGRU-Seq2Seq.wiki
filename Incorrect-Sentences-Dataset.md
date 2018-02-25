@@ -27,10 +27,16 @@ The second solution found was to use the [WMT '15 English-to-French dataset](htt
 
 ![Pivot Language Translation](https://github.com/gcunhase/LanguageCorrection/blob/master/images/translationPivotLanguage.png "Pivot Language Translation")
 
+#### Examples
+* Men of African American origin are at greater risk -> African-American men are also more at risk
+* Tobacco is about 85% of lung cancer -> Cigarettes are linked to 85% of lung cancer
 
 #### Limitations
-Translation bound
-
+* Takes a lot of time to translate the entire data
+* Google limitation: only 2,000,000 characters can de translated a day (about 15,000 sentences in this dataset)
+* Synonym: Tobacco vs Cigarette. Translation is different than original text but still correct
+* Only a few sentences are actually wrong and have an acceptable desired output that is quite similar to the wrong text
+* Translation bound
 
 ## Third Solution: POS-Tagging of WMT'15 English Data
 The original data consists of 22,000,000 sentences of various lengths totaling about 20GB of disk space. However, MTGRU’s performance can be better observed in longer sentences. So, for this purpose, we consider only sentences that consist of 15 to 20 words, giving us a total of 3,000,000 sentences. The *target data* is said subset of the available English document.
