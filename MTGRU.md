@@ -31,7 +31,7 @@ Works only on Tensorflow 1.0.1: IBM server
 
 ```python -c 'import sys; sys.path.insert(0, "/opt/DL/tensorflow/lib/python2.7/site-packages"); import tensorflow as tf; print(tf.__version__)'```
 
-### Credits
+### Acknowledgement
 Huge thanks for code contribution to Dennis Moirangthem from ABRLab, South Korea.
 
 Edited with prose.io
