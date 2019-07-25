@@ -4,6 +4,4 @@
 
 [MTGRU Setup](./MTGRU)
 
-[Future Work](./Future%20Work)
-
 [Notes](./Notes)
